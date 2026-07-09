@@ -1,0 +1,20 @@
+{
+  "name": "selenium_mcp_server",
+  "version": "1.0.0",
+  "description": "Selenium MCP Server for browser automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["selenium", "mcp", "browser", "automation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "selenium-webdriver": "^4.16.0",
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
